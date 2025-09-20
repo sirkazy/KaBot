@@ -1,0 +1,45 @@
+.chatbot-header{
+  position: fixed;
+  top: 0;
+  z-index: 1099;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(226, 38, 226);
+  padding: 0 20px;
+  margin-bottom: 60px;
+}
+
+.chatbot-header .header-info{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.chatbot-header .header-info svg{
+  width: 25px;
+  height: 25px;
+  background-color: #fff;
+  border-radius: 50%;
+  padding: 5px;
+  fill: rgb(226, 38, 226);
+}
+
+.chatbot-header .header-info .logo-text{
+  color: #fff;
+}
+
+.chatbot-header button{
+  background: rgb(226, 38, 226);
+  width: 30px;
+  height: 30px;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  margin-right: 30px;
+}
+
